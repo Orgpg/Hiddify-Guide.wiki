@@ -48,14 +48,14 @@
 
 <h3>📋 Step 2 : Add From Clipboard ကိုနှိပ်ပါ။</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Step2.jpg" width="50%">
+  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Step2.jpg" width="40%">
 </p>
 
 <hr>
 
 <h3>📝 Step 3 : "Allow Paste" ကိုနှိပ်ပါ။</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Step3.jpg" width="50%">
+  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Step3.jpg" width="40%">
 </p>
 
 <hr>
@@ -69,21 +69,21 @@
 
 <h3>📊 Step 5 : Unlimited Gb & ဝယ်ယူထားသည့် Subscription Expiry Date</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Step5.jpg" width="50%">
+  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Step5.jpg" width="40%">
 </p>
 
 <hr>
 
 <h3>🔄 Step 6 : Subscription > Scan & Update</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Step6.jpg" width="50%">
+  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Step6.jpg" width="40%">
 </p>
 
 <hr>
 
 <h3>🔄 Step 7 : Subscription > Scan & Update</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Step7.jpg" width="50%">
+  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Step7.jpg" width="40%">
 </p>
 
 <hr>
@@ -96,7 +96,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/bot.jpg" width="50%">
+  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/bot.jpg" width="40%">
 </p>
 
 <p align="center">
