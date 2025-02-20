@@ -1,5 +1,3 @@
-# 🚀 Hiddify-Tutorial
-
 <p align="center">
   <img src="images/Header.jpg" width="50%">
 </p>
