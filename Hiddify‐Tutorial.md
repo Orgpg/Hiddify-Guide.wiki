@@ -41,7 +41,7 @@
 
 <h3>🛠 Step 1 : "+" ကိုနှိပ်ပါ။</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Step1.jpg" width="50%">
+  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Step1.jpg" width="40%">
 </p>
 
 <hr>
