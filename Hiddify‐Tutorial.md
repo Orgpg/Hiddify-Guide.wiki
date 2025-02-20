@@ -1,4 +1,5 @@
-<p align="center"># 
+***
+<p align="center">
   <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Header.jpg" width="50%">
 </p>
 
