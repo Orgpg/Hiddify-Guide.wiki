@@ -1,6 +1,6 @@
 ***
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Header.jpg" width="50%">
+  <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Header.jpg" width="60%">
 </p>
 
 <h2 align="center">📌 Hiddify Vpn Key ဖြင့်သုံးပုံလမ်းညွှန်</h2>
