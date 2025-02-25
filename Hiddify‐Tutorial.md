@@ -39,7 +39,7 @@
 
 <h2 align="center">📌 Step-by-Step Guide</h2>
 
-<h3>🛠 Step 1 : Admin ပေးသည့် Key ကို Copy ယူပီး "+" ကိုနှိပ်ပါ။</h3>
+<h3>🛠 Step 1 : Admin ပေးသည့် Key (Link) ကို Copy ယူပီး "+" ကိုနှိပ်ပါ။</h3>
 <p align="center">
   <img src="https://raw.githubusercontent.com/Orgpg/Hiddify-Guide/main/images/Step1.jpg" width="40%">
 </p>
